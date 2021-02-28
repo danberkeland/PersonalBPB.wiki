@@ -17,7 +17,7 @@ dayNum (0), qty (2), timeStamp (4), prodName (7), custName (8)
 
 ## Customer Object
 
-Name, nickName, zoneName, postTime, Addr1, Addr2, AddrCity, AddrZip, Email, FirstName, LastName, Phone, ToBePrinted, ToBeEmailed, Terms, Invoicing
+custName, nickName, zoneName, postTime, Addr1, Addr2, AddrCity, AddrZip, Email, FirstName, LastName, Phone, ToBePrinted, ToBeEmailed, Terms, Invoicing
 
 
 
