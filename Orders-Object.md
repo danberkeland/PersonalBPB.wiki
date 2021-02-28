@@ -12,7 +12,7 @@ name, nickName, packGroup, packSize, doughType, freezerThaw, packGroupOrder
 ## Standing/Holding Object
 
 ### OLD: Date,na,qty,na,ISO,na,na,prod,cust
-dayNum (0), qty (2), timeStamp (4), prodName (7), custName (8)
+dayNum (0), qty (2), timeStamp (4), prodName (7), custName (8), SO (2)
 
 
 ## Customer Object
